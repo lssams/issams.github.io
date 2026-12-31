@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dienstplan & Einsatzbesetzung · SAMS Clinical Information System</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAM0AAAEECAMAAAC88kCTAAAB/lBMVEUMHTkPIToAAAD81TT9/fwTV7X1zDH+/v4vNzP+5DhuZzbVtjlHSTOVhjislzhWVjX41kkLI0kACjGGeTYjLDHFqjm6ozkGS6z89dAuZ7R7czj9/f355ZDa6PQ8QjXSuEL9/f39/Pz422voyENiXTP67Kz+5kP9/f39/f39/f1Xh8WRiEPI2OqomEMIG0Ghjjdtl8uwyOO4pETj7PVEd7qXtdnhvTcDLGgDM3WHqdMDOocLRpV6dkNoZ0E8crjErEL44HyDfEObkUX68Lt7otKvxtwiXa5IfMLdwkOkvNndwTtUV0G80ehhjcZUg77q6uowOkGqqqqekDv/8zo8dMJeYDpekM3/9EQVUJyaueAxbcKmvuF/f3+qqv+/v7/B094ZYLocYMA7QkBfYEFskr6fweaq///MzMz/qqrgv0D434H//78AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD7Kzo0AAAAgHRSTlP//wD//f//BP////////////////////////8w/////89P//////+PsHD/////////////////////////////////////////////////Df8D/////////////wIDBP////////8DBQP//wQAAAAAAAAAAAAAAAAAAAAAAAAAAKDll/wAADgDSURBVHjazX33Yxs5ki7gplpodGQnWrRF2iZNB4qSLdtykuPMeDxx0+1tuHv3cv7/f39VhQ5AN5qkw9y+3h2ZoshufECh8FVAgV35ytdhe+3+yNd+OPvaMDrvXIPrprrwpeUTXxMU+2pAmtfQ/Ht37ty9cePGyHbB+3fv3Ll3E6FZvv8PRXP4h7odAOMmYhjtfyGum9faG/zh8B+IpunRw2v3AMfocy/AdO/aoXnLf1809WMRyOfjMDDVkL4AEfsSJCBZ9pZdvXr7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">
+  <style>
+
+:root {
+  --navy-950: #081224;
+  --navy-900: #0c1b33;
+  --navy-800: #13284a;
+  --navy-700: #1c3966;
+  --blue-600: #1458b5;
+  --blue-700: #0f4694;
+  --blue-50:  #eff5fc;
+  --gold-500: #fbd032;
+  --gold-600: #c79a0e;
+  --gold-50:  #fdf9e8;
+
+  --bg-canvas: #edf0f4;
+  --bg-panel:  #ffffff;
+  --bg-subtle: #f6f8fb;
+  --bg-hover:  #f0f4f9;
+
+  --line-100: #e2e7ef;
+  --line-200: #cdd6e3;
+  --line-300: #b2bfd1;
+
+  --ink-900: #0d1726;
+  --ink-700: #334155;
+  --ink-500: #5b6b80;
+  --ink-400: #7c8ca1;
+
+  --red-600: #b91c1c;
+  --red-50:  #fef2f2;
+  --red-200: #fecaca;
+  --amber-600: #b45309;
+  --amber-50:  #fffbeb;
+  --amber-200: #fde68a;
+  --green-600: #15803d;
+  --green-50:  #f0fdf4;
+  --green-200: #bbf7d0;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+  --sidebar-w: 248px;
+  --topbar-h: 54px;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  font-family: var(--font-sans);
+  background: var(--bg-canvas);
+  color: var(--ink-900);
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.48;
+  -webkit-font-smoothing: antialiased;
+}
+.ico { width: 15px; height: 15px; flex-shrink: 0; display: inline-block; vertical-align: -2px; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* --- APPLICATION WORKSTATION SHELL --- */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* FIXED LEFT COMMAND RAIL */
+.app-sidebar {
+  position: fixed;
+  top: 0; left: 0; bottom: 0;
+  width: var(--sidebar-w);
+  background: var(--navy-900);
+  color: #dbe4f0;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+  border-right: 1px solid #050c19;
+  transition: transform 0.2s ease;
+}
+.sidebar-brand {
+  padding: 16px 16px 14px;
+  background: var(--navy-950);
+  border-bottom: 2px solid var(--gold-500);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #ffffff;
+}
+.sidebar-brand img {
+  width: 40px;
+  height: 51px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.sidebar-brand-title {
+  font-size: 0.94rem;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  color: #ffffff;
+  line-height: 1.15;
+}
+.sidebar-brand-sub {
+  font-size: 0.66rem;
+  font-family: var(--font-mono);
+  color: var(--gold-500);
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+.sidebar-brand-org {
+  font-size: 0.67rem;
+  color: #94a3b8;
+  margin-top: 1px;
+}
+
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 0;
+}
+.nav-section-label {
+  padding: 12px 18px 5px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  color: #6f829c;
+}
+.nav-section-label:first-child { padding-top: 2px; }
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 18px;
+  color: #c5d1e0;
+  text-decoration: none;
+  font-size: 0.83rem;
+  font-weight: 500;
+  border-left: 3px solid transparent;
+  transition: background 0.12s, color 0.12s;
+}
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+}
+.sidebar-link.active {
+  background: var(--navy-800);
+  color: #ffffff;
+  font-weight: 600;
+  border-left-color: var(--gold-500);
+}
+.sidebar-link.active .ico { color: var(--gold-500); }
+
+/* Sidebar Bottom Session / Access Control Widget */
+.sidebar-session {
+  padding: 12px 14px;
+  background: var(--navy-950);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.session-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+.session-role-tag {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 2px;
+  background: rgba(255,255,255,0.09);
+  color: #cbd5e1;
+}
+.session-role-tag.role-supervisor { background: rgba(20, 88, 181, 0.45); color: #bfdbfe; }
+.session-role-tag.role-admin { background: rgba(251, 208, 50, 0.18); color: var(--gold-500); border: 1px solid rgba(251,208,50,0.4); }
+.session-user-name {
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: #f8fafc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 8px;
+}
+.session-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 10px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e2e8f0;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.14s;
+}
+.session-btn:hover { background: var(--blue-600); border-color: var(--blue-600); color: #ffffff; }
+
+/* MAIN WORKSPACE COLUMN */
+.app-workspace {
+  margin-left: var(--sidebar-w);
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* RAZOR-SHARP INSTITUTIONAL TOP BAR */
+.app-topbar {
+  height: var(--topbar-h);
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--line-200);
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 700;
+}
+.topbar-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: 1px solid var(--line-200);
+  padding: 6px 8px;
+  border-radius: 3px;
+  color: var(--navy-900);
+  cursor: pointer;
+}
+.crumb-path {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  color: var(--ink-400);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.topbar-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--navy-900);
+  line-height: 1.2;
+}
+.topbar-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.sys-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.74rem;
+  color: var(--ink-700);
+  font-family: var(--font-mono);
+  padding: 4px 10px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line-100);
+  border-radius: 3px;
+}
+.sys-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green-600); }
+
+/* WORKSPACE CONTENT */
+.workspace-body {
+  padding: 20px 24px 40px;
+  flex: 1;
+  max-width: 1440px;
+  width: 100%;
+}
+
+/* STRUCTURAL PANELS (SHARP CORNERS, HAIRLINE BORDERS, ZERO AI-SLOP) */
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--line-200);
+  border-radius: 3px;
+  margin-bottom: 18px;
+}
+.panel-head {
+  padding: 11px 16px;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--line-100);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.panel-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.55px;
+  color: var(--navy-900);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.panel-sub {
+  font-size: 0.75rem;
+  color: var(--ink-500);
+}
+.panel-body { padding: 16px; }
+.panel-body.flush { padding: 0; }
+
+/* PAGE ACTION BAR */
+.action-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line-200);
+}
+.action-header h1 {
+  margin: 0;
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--navy-900);
+  letter-spacing: -0.2px;
+}
+.action-header p {
+  margin: 3px 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-500);
+}
+.action-group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+/* BUTTONS — CRISP ARCHITECTURAL */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 3px;
+  font-weight: 600;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 0.12s, border-color 0.12s, color 0.12s;
+  text-decoration: none;
+  font-family: inherit;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.btn-primary { background: var(--navy-900); color: #ffffff; }
+.btn-primary:hover { background: var(--navy-700); }
+.btn-blue { background: var(--blue-600); color: #ffffff; }
+.btn-blue:hover { background: var(--blue-700); }
+.btn-gold { background: var(--gold-500); color: var(--navy-950); border-color: var(--gold-600); }
+.btn-gold:hover { background: #f2c41d; }
+.btn-outline { background: #ffffff; color: var(--ink-900); border-color: var(--line-200); }
+.btn-outline:hover { background: var(--bg-subtle); border-color: var(--navy-900); }
+.btn-danger { background: #ffffff; color: var(--red-600); border-color: var(--red-200); }
+.btn-danger:hover { background: var(--red-600); color: #ffffff; border-color: var(--red-600); }
+.btn-sm { padding: 5px 9px; font-size: 0.74rem; }
+.btn-muted-lock { background: #f4f6f9; color: var(--ink-500); border-color: var(--line-200); }
+.btn-muted-lock:hover { background: #e8edf4; color: var(--navy-900); border-color: var(--line-300); }
+
+/* DATA TABLES — HIGH-DENSITY HOSPITAL STANDARD */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+.data-table th {
+  background: var(--bg-subtle);
+  color: var(--ink-500);
+  text-align: left;
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--line-200);
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+.data-table td {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--line-100);
+  vertical-align: middle;
+}
+.data-table tbody tr:hover { background: var(--bg-hover); }
+.data-table tr:last-child td { border-bottom: none; }
+
+/* STATUS MARKERS (CLEAN INSTITUTIONAL TAGS, NOT BUBBLY PILLS) */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px;
+  border-radius: 2px;
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.35px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+.tag-navy  { background: #e6ecf5; color: var(--navy-900); border-color: #cbd7e8; }
+.tag-blue  { background: var(--blue-50); color: var(--blue-600); border-color: #bfd6f5; }
+.tag-gold  { background: var(--gold-50); color: #825f00; border-color: #edd068; }
+.tag-red   { background: var(--red-50); color: var(--red-600); border-color: var(--red-200); }
+.tag-amber { background: var(--amber-50); color: var(--amber-600); border-color: var(--amber-200); }
+.tag-green { background: var(--green-50); color: var(--green-600); border-color: var(--green-200); }
+.tag-slate { background: #f1f5f9; color: var(--ink-500); border-color: var(--line-200); }
+
+.dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+.dot-green { background: var(--green-600); }
+.dot-amber { background: var(--amber-600); }
+.dot-red   { background: var(--red-600); }
+.dot-blue  { background: var(--blue-600); }
+.dot-slate { background: #94a3b8; }
+
+/* FORMS */
+.form-grid   { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.form-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.form-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.form-group  { display: flex; flex-direction: column; gap: 4px; }
+.form-group.full { grid-column: 1 / -1; }
+.form-group label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.45px;
+  color: var(--ink-500);
+}
+.form-control {
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid var(--line-200);
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  color: var(--ink-900);
+  background: #ffffff;
+}
+.form-control:focus {
+  outline: none;
+  border-color: var(--blue-600);
+  box-shadow: 0 0 0 2px rgba(20, 88, 181, 0.14);
+}
+textarea.form-control { resize: vertical; min-height: 74px; line-height: 1.44; }
+
+/* INLINE ACCESS STRIP */
+.clearance-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 9px 14px;
+  background: #ffffff;
+  border: 1px solid var(--line-200);
+  border-left: 3px solid var(--navy-900);
+  margin-bottom: 16px;
+  font-size: 0.8rem;
+  color: var(--ink-700);
+}
+.clearance-strip.elevated {
+  background: var(--gold-50);
+  border-color: #e6cc6e;
+  border-left-color: var(--gold-600);
+  color: var(--navy-900);
+}
+
+/* MODALS & TOAST */
+.modal-backdrop {
+  position: fixed; inset: 0;
+  background: rgba(8, 18, 36, 0.6);
+  display: none; align-items: center; justify-content: center;
+  z-index: 5000; padding: 20px;
+}
+.modal-backdrop.open { display: flex; }
+.modal-box {
+  background: #ffffff; width: 100%; max-width: 700px; max-height: 90vh; overflow-y: auto;
+  border-radius: 3px; border: 1px solid var(--line-300); border-top: 3px solid var(--navy-900);
+  box-shadow: 0 20px 50px rgba(8, 18, 36, 0.28);
+}
+.modal-header {
+  padding: 13px 18px; border-bottom: 1px solid var(--line-100); background: var(--bg-subtle);
+  display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 10;
+}
+.modal-header h3 { margin: 0; font-size: 0.96rem; font-weight: 700; color: var(--navy-900); display: flex; align-items: center; gap: 8px; }
+.modal-body { padding: 18px; }
+.modal-footer { padding: 11px 18px; border-top: 1px solid var(--line-100); background: var(--bg-subtle); display: flex; justify-content: flex-end; gap: 8px; }
+
+.sams-toast {
+  position: fixed; bottom: 20px; right: 20px;
+  transform: translateY(70px);
+  background: var(--navy-950); color: #ffffff;
+  border-left: 3px solid var(--gold-500);
+  padding: 10px 16px; border-radius: 3px;
+  font-size: 0.81rem; font-weight: 600;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  z-index: 9999; opacity: 0; transition: all 0.22s ease; pointer-events: none;
+}
+.sams-toast.show { transform: translateY(0); opacity: 1; }
+
+.app-footer {
+  padding: 12px 24px;
+  border-top: 1px solid var(--line-200);
+  background: var(--bg-panel);
+  font-size: 0.73rem;
+  color: var(--ink-400);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.app-footer strong { color: var(--ink-700); }
+
+.sidebar-overlay {
+  display: none;
+  position: fixed; inset: 0;
+  background: rgba(8, 18, 36, 0.55);
+  z-index: 950;
+}
+.sidebar-overlay.open { display: block; }
+
+@media (max-width: 980px) {
+  .app-sidebar { transform: translateX(-100%); }
+  .app-sidebar.open { transform: translateX(0); }
+  .app-workspace { margin-left: 0; }
+  .mobile-menu-btn { display: inline-flex; }
+  .workspace-body { padding: 16px 14px 36px; }
+  .app-topbar { padding: 0 14px; }
+}
+@media (max-width: 680px) {
+  .form-grid, .form-grid-3, .form-grid-4 { grid-template-columns: 1fr; }
+  .sys-indicator { display: none; }
+}
+
+
+.dept-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
+.dept-btn {
+  background: #ffffff; border: 1px solid var(--line-200); color: var(--ink-700);
+  padding: 8px 14px; border-radius: 3px; cursor: pointer; font-weight: 600; font-size: 0.8rem;
+}
+.dept-btn:hover { border-color: var(--navy-900); color: var(--navy-900); }
+.dept-btn.active { background: var(--navy-900); color: #ffffff; border-color: var(--navy-900); border-bottom: 2px solid var(--gold-500); }
+
+.admin-panel { display: none; }
+.admin-panel.open { display: block; }
+.row-current-week { background: var(--gold-50) !important; }
+.strikethrough-name { color: var(--ink-400); text-decoration: line-through; }
+
+  </style>
+</head>
+<body>
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="SAMS.toggleSidebar()"></div>
+
+<div class="app-shell">
+  <aside class="app-sidebar" id="appSidebar">
+    <a href="index.html" class="sidebar-brand">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAM0AAAEECAMAAAC88kCTAAAB/lBMVEUMHTkPIToAAAD81TT9/fwTV7X1zDH+/v4vNzP+5DhuZzbVtjlHSTOVhjislzhWVjX41kkLI0kACjGGeTYjLDHFqjm6ozkGS6z89dAuZ7R7czj9/f355ZDa6PQ8QjXSuEL9/f39/Pz422voyENiXTP67Kz+5kP9/f39/f39/f1Xh8WRiEPI2OqomEMIG0Ghjjdtl8uwyOO4pETj7PVEd7qXtdnhvTcDLGgDM3WHqdMDOocLRpV6dkNoZ0E8crjErEL44HyDfEObkUX68Lt7otKvxtwiXa5IfMLdwkOkvNndwTtUV0G80ehhjcZUg77q6uowOkGqqqqekDv/8zo8dMJeYDpekM3/9EQVUJyaueAxbcKmvuF/f3+qqv+/v7/B094ZYLocYMA7QkBfYEFskr6fweaq///MzMz/qqrgv0D434H//78AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD7Kzo0AAAAgHRSTlP//wD//f//BP////////////////////////8w/////89P//////+PsHD/////////////////////////////////////////////////Df8D/////////////wIDBP////////8DBQP//wQAAAAAAAAAAAAAAAAAAAAAAAAAAKDll/wAADgDSURBVHjazX33Yxs5ki7gplpodGQnWrRF2iZNB4qSLdtykuPMeDxx0+1tuHv3cv7/f39VhQ5AN5qkw9y+3h2ZoshufECh8FVAgV35ytdhe+3+yNd+OPvaMDrvXIPrprrwpeUTXxMU+2pAmtfQ/Ht37ty9cePGyHbB+3fv3Ll3E6FZvv8PRXP4h7odAOMmYhjtfyGum9faG/zh8B+IpunRw2v3AMfocy/AdO/aoXnLf1809WMRyOfjMDDVkL4AEfsSJCBZ9pZdvXr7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" alt="SAMS Official Emblem">
+      <div>
+        <div class="sidebar-brand-title">SAMS CIS</div>
+        <div class="sidebar-brand-sub">State of San Andreas</div>
+        <div class="sidebar-brand-org">Medical Services · Est. 2005</div>
+      </div>
+    </a>
+
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Klinikbetrieb</div>
+      <a href="index.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Lagebild &amp; Übersicht</span></a>
+      <a href="patienten.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Patientenregister (ePA)</span></a>
+      <a href="befunde.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg><span>Arztbrief &amp; Befund (PDF)</span></a>
+      <div class="nav-section-label">Personal &amp; Einsatz</div>
+      <a href="dienstplan.html" class="sidebar-link active"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Dienstplan (Roster)</span></a>
+      <a href="personal.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span>Personal &amp; Ränge</span></a>
+            <div class="nav-section-label">Ausbildung &amp; Studium</div>
+      <a href="academy.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>SAMS Academy</span><svg style="width:11px;height:11px;margin-left:auto;opacity:0.65;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></a>
+      <div class="nav-section-label">Klinisches Handbuch</div>
+      <a href="medis.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg><span>Arzneimittel &amp; Rechner</span></a>
+      <a href="wdb.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4"/><path d="m9 14 2 2 4-4"/></svg><span>Leitlinien &amp; SOPs</span></a>
+    </nav>
+
+    <div class="sidebar-session">
+      <div class="session-meta">
+        <span class="session-role-tag" id="sidebarRoleTag">STUFE 1 · BASIS</span>
+        <span style="font-size:0.65rem; color:#6f829c; font-family:var(--font-mono);">v7.0</span>
+      </div>
+      <div class="session-user-name" id="sidebarUserName">Klinikpersonal (Basis)</div>
+      <button type="button" class="session-btn" id="sidebarAuthBtn" onclick="SAMS.openAuthModal()">Freigabe / Anmelden</button>
+    </div>
+  </aside>
+
+  <div class="app-workspace">
+    <header class="app-topbar">
+      <div class="topbar-left">
+        <button type="button" class="mobile-menu-btn" onclick="SAMS.toggleSidebar()" aria-label="Menü"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+        <div>
+          <div class="crumb-path">SAMS / OPS / DIENSTPLAN</div>
+          <div class="topbar-title">Dienstplan & Einsatzbesetzung</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span class="sys-indicator"><span class="sys-dot"></span>PHMC · <span id="samsClock">--.--.----</span></span>
+        <button type="button" class="btn btn-outline btn-sm" onclick="SAMS.openAuthModal('supervisor', 'Dienstplan verwalten')"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Dienstplan-Freigabe</button>
+      </div>
+    </header>
+
+    <main class="workspace-body">
+      <div class="action-header">
+        <div>
+          <h1>Dienstplan &amp; Wöchentliche Einsatzbesetzung</h1>
+          <p>Automatische Wochenrotation mit globaler Ausfall- und Vertretungsberechnung für alle SAMS-Bereiche.</p>
+        </div>
+        <div class="action-group">
+          <a href="personal.html" class="btn btn-outline"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Personalverzeichnis</a>
+        </div>
+      </div>
+
+      <div class="clearance-strip" id="dpAccessBar"></div>
+
+      <div class="dept-tabs">
+        <button type="button" class="dept-btn active" onclick="changeDept('command', this)">1. Command &amp; Executive</button>
+        <button type="button" class="dept-btn" onclick="changeDept('hospital', this)">2. Hospital Medical Staff</button>
+        <button type="button" class="dept-btn" onclick="changeDept('ems_lead', this)">3. EMS Leadership</button>
+        <button type="button" class="dept-btn" onclick="changeDept('ems_field', this)">4. EMS &amp; Field Operations</button>
+      </div>
+
+      <section class="panel admin-panel" id="adminPanel">
+        <div class="panel-head">
+          <span class="panel-title">Besetzung der ausgewählten Abteilung verwalten (Command)</span>
+          <button type="button" class="btn btn-danger btn-sm" onclick="clearAllStrikes()">Alle globalen Ausfälle zurücksetzen</button>
+        </div>
+        <div class="panel-body">
+          <div class="form-grid-3">
+            <div class="form-group"><label>Name &amp; Titel</label><input type="text" id="newMemberName" class="form-control" placeholder="z.B. Dr. med. Sarah Reed"></div>
+            <div class="form-group"><label>Offizieller SAMS-Dienstrang</label><select id="newMemberRank" class="form-control"></select></div>
+            <div class="form-group"><label>Aktion</label><button type="button" class="btn btn-primary" style="height:35px;" onclick="addTeamMember()">Zur Rotation hinzufügen</button></div>
+          </div>
+          <div id="teamMembersList" style="margin-top:12px; display:flex; gap:6px; flex-wrap:wrap;"></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <span class="panel-title" id="rosterTableTitle">Schichtrotation · 12-Wochen-Vorschau</span>
+          <span class="panel-sub">Gelb markiert: Laufende Kalenderwoche</span>
+        </div>
+        <div class="panel-body flush" style="overflow-x:auto;" id="scheduleContainer"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div><strong>San Andreas State Medical Services (SAMS)</strong> · Chief of Medical Service: Dr. med. Liam Whitaker · Pillbox Hill Medical Center, Los Santos, SA 90014</div>
+      <div class="mono">www.sams.gov · Emergency 911</div>
+    </footer>
+  </div>
+</div>
+
+<script>
+
+const SAMS = (() => {
+  const KEYS = {
+    PATIENTS: 'sams_patients_v3',
+    REPORTS: 'sams_reports_v3',
+    STRIKES: 'sams_global_strikes_v3',
+    TEAMS: 'sams_roster_teams_v3',
+    PERSONNEL: 'sams_personnel_v3',
+    NOTICES: 'sams_notices_v3',
+    BEDS: 'sams_hospital_beds_v3',
+    AUDIT: 'sams_audit_log_v3',
+    PINS: 'sams_access_pins_v3',
+    AUTH: 'sams_auth_session_v3'
+  };
+
+  ['patients', 'reports'].forEach(k => {
+    const prev = localStorage.getItem('sams_' + k + '_v2') || localStorage.getItem('sams_' + k + '_v1');
+    if (prev && !localStorage.getItem('sams_' + k + '_v3')) localStorage.setItem('sams_' + k + '_v3', prev);
+  });
+
+  const RANK_CATALOG = [
+    { level: 1, code: 'CMD-1', category: 'Command & Executive Level (Leitungsebene)', rank: 'Chief of Medical Service', desc: 'Gesamtleitung des SAMS (Krankenhaus & Rettungsdienst)', access: 'admin', color: '#0c1b33' },
+    { level: 1, code: 'CMD-2', category: 'Command & Executive Level (Leitungsebene)', rank: 'Deputy Chief', desc: 'Stellvertretende Gesamtleitung', access: 'admin', color: '#13284a' },
+    { level: 1, code: 'CMD-3', category: 'Command & Executive Level (Leitungsebene)', rank: 'Chief of Staff', desc: 'Leitung der Ärzteschaft, Personalwesen & Klinikbetrieb', access: 'admin', color: '#1c3966' },
+    { level: 2, code: 'MED-1', category: 'Hospital Medical Staff (Ärztlicher Dienst)', rank: 'Chief Doctor', desc: 'Chefarzt eines Fachgebiets', access: 'supervisor', color: '#1458b5' },
+    { level: 2, code: 'MED-2', category: 'Hospital Medical Staff (Ärztlicher Dienst)', rank: 'Senior Doctor', desc: 'Oberarzt / Leitender Facharzt', access: 'supervisor', color: '#1d4ed8' },
+    { level: 2, code: 'MED-3', category: 'Hospital Medical Staff (Ärztlicher Dienst)', rank: 'Attending Doctor', desc: 'Facharzt (eigenverantwortliche OPs & Behandlungen)', access: 'staff', color: '#2563eb' },
+    { level: 2, code: 'MED-4', category: 'Hospital Medical Staff (Ärztlicher Dienst)', rank: 'Resident Doctor', desc: 'Assistenzarzt (in Facharztausbildung)', access: 'staff', color: '#3b82f6' },
+    { level: 2, code: 'MED-5', category: 'Hospital Medical Staff (Ärztlicher Dienst)', rank: 'Registered Nurse (RN)', desc: 'Pflegefachkraft / Notaufnahme-Pflege (optional)', access: 'staff', color: '#0284c7' },
+    { level: 3, code: 'EMS-1', category: 'EMS & Field Operations (Rettungsdienst)', rank: 'EMS Captain', desc: 'Wachleitung / Gesamtleitung Rettungsdienst', access: 'supervisor', color: '#b45309' },
+    { level: 3, code: 'EMS-2', category: 'EMS & Field Operations (Rettungsdienst)', rank: 'EMS Lieutenant', desc: 'Schichtleitung / Field Supervisor', access: 'supervisor', color: '#d97706' },
+    { level: 3, code: 'EMS-3', category: 'EMS & Field Operations (Rettungsdienst)', rank: 'MICU Paramedic', desc: 'Intensiv-Notfallsanitäter (Mobile Intensive Care Unit, erweiterte Maßnahmen & Intensivtransport)', access: 'staff', color: '#15803d' },
+    { level: 3, code: 'EMS-4', category: 'EMS & Field Operations (Rettungsdienst)', rank: 'Paramedic', desc: 'Notfallsanitäter (eigenständige invasive Maßnahmen & Medikamentengabe)', access: 'staff', color: '#16a34a' },
+    { level: 3, code: 'EMS-5', category: 'EMS & Field Operations (Rettungsdienst)', rank: 'EMT Defibrillation (EMT-D)', desc: 'Rettungssanitäter (erweiterte Basisversorgung inkl. Frühdefibrillation / EKG-Monitoring)', access: 'staff', color: '#0f766e' },
+    { level: 3, code: 'EMS-6', category: 'EMS & Field Operations (Rettungsdienst)', rank: 'EMT', desc: 'Rettungshelfer (Basis-Versorgung, Transport & Unterstützung)', access: 'staff', color: '#475569' }
+  ];
+
+  const DEFAULT_PINS = { supervisor: '1905', admin: '2504' };
+
+  const DEFAULT_PERSONNEL = [
+    {
+      id: 'SAMS-001',
+      name: 'Dr. med. Liam Whitaker',
+      rank: 'Chief of Medical Service',
+      secondaryRank: 'Chief Doctor',
+      division: 'Command & Executive Level / Hospital Medical Staff',
+      license: 'State Medical License #SA-001-MD',
+      status: 'Aktiv im Dienst',
+      color: '#0c1b33',
+      joined: '2026-12-31'
+    }
+  ];
+
+  const DEFAULT_TEAMS = {
+    command: [{ name: 'Dr. med. Liam Whitaker', role: 'Chief of Medical Service & Chief Doctor', color: '#0c1b33' }],
+    hospital: [{ name: 'Dr. med. Liam Whitaker', role: 'Chief Doctor · Chefarzt & Gesamtleitung', color: '#1458b5' }],
+    ems_lead: [{ name: 'Dr. med. Liam Whitaker', role: 'Chief of Medical Service (Kommissarische EMS-Leitung)', color: '#0c1b33' }],
+    ems_field: []
+  };
+
+  const DEFAULT_PATIENTS = [
+    {
+      id: 'MRN-2026-1042',
+      firstName: 'Marcus', lastName: 'Vance', dob: '1988-04-17', gender: 'Männlich', ssn: 'SA-482-9104',
+      phone: '(555) 014-8210', address: '412 Eclipse Blvd, Vinewood, Los Santos, SA 90028',
+      insurance: 'San Andreas Health Plan (SAHP-Gold)', bloodType: '0 Positiv', status: 'Stationär',
+      ward: 'Pillbox Hill – Unfallchirurgie 3B (Zi. 304)',
+      allergies: 'Penicillin (Anaphylaxie-Risiko), jodhaltiges Kontrastmittel',
+      conditions: 'Arterielle Hypertonie, Z.n. laparoskopischer Appendektomie (2019)',
+      medications: 'Ramipril 5 mg 1-0-0, Pantoprazol 40 mg 1-0-0',
+      emergencyContact: 'Elena Vance (Ehefrau) – (555) 019-2041',
+      vitals: [
+        { date: '2026-12-30 18:45', bp: '132/84', hr: '78', spo2: '98', temp: '36.9', rr: '15', gcs: '15', note: 'Post-OP kreislaufstabil, Analgesie ausreichend (NRS 2/10)' },
+        { date: '2026-12-30 14:10', bp: '104/68', hr: '112', spo2: '95', temp: '36.4', rr: '21', gcs: '15', note: 'Schockraum-Übergabe nach Verkehrsunfall (Route 68)' }
+      ],
+      notes: '30.12.2026 – Stationäre Aufnahme nach Hochrasanztrauma (VU). Distale Radiusfraktur rechts operativ mittels palmarer winkelstabiler Plattenosteosynthese (ORIF) versorgt. Traumaspirale ohne Hinweis auf innere Verletzungen.'
+    },
+    {
+      id: 'MRN-2026-1043',
+      firstName: 'Sarah', lastName: 'Kowalski', dob: '1994-09-03', gender: 'Weiblich', ssn: 'SA-773-2201',
+      phone: '(555) 017-3490', address: '88 Vespucci Canals Dr, Los Santos, SA 90291',
+      insurance: 'Los Santos Public Care', bloodType: 'A Positiv', status: 'ZNA / Notaufnahme',
+      ward: 'Pillbox Hill – ZNA Überwachungsplatz 2',
+      allergies: 'Keine bekannt (NKDA)',
+      conditions: 'Asthma bronchiale allergicum (seit Kindheit)',
+      medications: 'Salbutamol DA 100 µg bei Bedarf',
+      emergencyContact: 'Tom Kowalski (Bruder) – (555) 011-4820',
+      vitals: [
+        { date: '2026-12-30 20:15', bp: '118/76', hr: '104', spo2: '93', temp: '37.1', rr: '24', gcs: '15', note: 'Exspiratorisches Giemen bds., Inhalation Salbutamol/Ipratropium + 100 mg Prednisolon i.v.' }
+      ],
+      notes: '30.12.2026 – Einlieferung über SAMS Ambulance bei akuter Asthma-Exazerbation. Unter inhalativer Bronchodilatation und systemischer Kortikoidgabe rasche klinische Besserung.'
+    }
+  ];
+
+  const DEFAULT_NOTICES = [
+    { id: 1, ref: 'SAMS-DIR-2026-01', level: 'info', date: '2026-12-31', author: 'Dr. med. Liam Whitaker · Chief of Medical Service', title: 'SAMS Personalaufbau & Verbindliche Dienstrangordnung', text: 'Die offizielle 3-Ebenen-Dienstrangordnung (Command & Executive Level, Hospital Medical Staff, EMS & Field Operations) ist verbindlich in Kraft. Neueinstellungen erfolgen über das Personalmodul.' },
+    { id: 2, ref: 'SAMS-SOP-2026-14', level: 'warning', date: '2026-12-30', author: 'Dr. med. Liam Whitaker · Chief Doctor', title: 'Einhaltung der STEMI- & TXA-Zeitfenster (Rev. 2026)', text: 'Präklinische 12-Kanal-EKG-Ableitung innerhalb von 10 Minuten nach Erstkontakt sowie Tranexamsäure-Gabe (1 g i.v.) zwingend innerhalb von 3 Stunden nach Trauma-Ereignis.' },
+    { id: 3, ref: 'SAMS-SEC-2026-03', level: 'critical', date: '2026-12-29', author: 'Office of the Chief of Medical Service', title: 'Zugriffsschutz & Revisionsprotokoll für Klinikdaten', text: 'Alle Löschvorgänge, Personaländerungen und System-Backups sind durch das SAMS-Berechtigungssystem geschützt und werden im Audit-Log dokumentiert.' }
+  ];
+
+  const DEFAULT_BEDS = {
+    er: { label: 'Zentrale Notaufnahme (ZNA)', used: 4, total: 12 },
+    icu: { label: 'Intensivmedizin (ICU / IMC)', used: 2, total: 6 },
+    or: { label: 'Zentral-OP / Schockraum', used: 1, total: 4 },
+    ward: { label: 'Normalstation (Pillbox Hill)', used: 12, total: 40 }
+  };
+
+  let pendingAuthCallback = null;
+
+  function load(key, fallback) {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) { localStorage.setItem(key, JSON.stringify(fallback)); return JSON.parse(JSON.stringify(fallback)); }
+      return JSON.parse(raw);
+    } catch (e) { return JSON.parse(JSON.stringify(fallback)); }
+  }
+  function save(key, value) { localStorage.setItem(key, JSON.stringify(value)); }
+
+  function getPins() { return load(KEYS.PINS, DEFAULT_PINS); }
+  function savePins(p) { save(KEYS.PINS, p); }
+
+  function getAuth() {
+    try {
+      const raw = sessionStorage.getItem(KEYS.AUTH) || localStorage.getItem(KEYS.AUTH);
+      if (raw) return JSON.parse(raw);
+    } catch (e) {}
+    return { role: 'staff', user: 'Klinikpersonal (Basis)', loginAt: null };
+  }
+
+  function setAuth(authObj, persist) {
+    sessionStorage.setItem(KEYS.AUTH, JSON.stringify(authObj));
+    if (persist) localStorage.setItem(KEYS.AUTH, JSON.stringify(authObj));
+    else localStorage.removeItem(KEYS.AUTH);
+    updateAuthHeaderUI();
+    window.dispatchEvent(new CustomEvent('sams-auth-changed', { detail: authObj }));
+  }
+
+  function logout() {
+    const prev = getAuth();
+    addAudit('Abmeldung', prev.user + ' (' + roleLabel(prev.role) + ') abgemeldet');
+    sessionStorage.removeItem(KEYS.AUTH);
+    localStorage.removeItem(KEYS.AUTH);
+    updateAuthHeaderUI();
+    window.dispatchEvent(new CustomEvent('sams-auth-changed', { detail: getAuth() }));
+    toast('Sitzung beendet. Basis-Zugang (Löschschutz) aktiv.');
+  }
+
+  function roleLevel(role) { return role === 'admin' ? 3 : (role === 'supervisor' ? 2 : 1); }
+  function roleLabel(role) {
+    if (role === 'admin') return 'Command & Executive (Stufe 3)';
+    if (role === 'supervisor') return 'Schichtleitung / OA (Stufe 2)';
+    return 'Basis-Zugang (Stufe 1)';
+  }
+  function can(requiredRole) { return roleLevel(getAuth().role) >= roleLevel(requiredRole); }
+
+  // Supports optional onSuccess callback so action continues seamlessly right after login!
+  function requireRole(requiredRole, actionDescription, onSuccess) {
+    if (can(requiredRole)) {
+      if (typeof onSuccess === 'function') onSuccess();
+      return true;
+    }
+    pendingAuthCallback = typeof onSuccess === 'function' ? onSuccess : null;
+    openAuthModal(requiredRole, actionDescription);
+    return false;
+  }
+
+  function getAudit() {
+    return load(KEYS.AUDIT, [
+      { ts: '2026-12-31 08:00', user: 'Dr. med. Liam Whitaker', role: 'admin', action: 'Systemstart', detail: 'SAMS CIS Workstation mit 14-Rang-Struktur & RBAC initialisiert.' }
+    ]);
+  }
+  function addAudit(action, detail) {
+    const auth = getAuth(), logs = getAudit(), now = new Date();
+    const ts = now.toISOString().slice(0, 10) + ' ' + now.toTimeString().slice(0, 5);
+    logs.unshift({ ts, user: auth.user, role: auth.role, action, detail });
+    if (logs.length > 150) logs.length = 150;
+    save(KEYS.AUDIT, logs);
+  }
+
+  function ensureAuthModal() {
+    if (document.getElementById('samsAuthModal')) return;
+    const wrap = document.createElement('div');
+    wrap.id = 'samsAuthModal';
+    wrap.className = 'modal-backdrop';
+    wrap.innerHTML = `
+      <div class="modal-box" style="max-width:580px;">
+        <div class="modal-header">
+          <h3><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> SAMS Zugriffs- &amp; Berechtigungsverwaltung</h3>
+          <button type="button" class="btn btn-sm btn-outline" onclick="SAMS.closeAuthModal()">Schließen</button>
+        </div>
+        <div class="modal-body" id="samsAuthBody"></div>
+      </div>`;
+    document.body.appendChild(wrap);
+  }
+
+  function openAuthModal(suggestedRole, reasonText) {
+    ensureAuthModal();
+    const auth = getAuth(), body = document.getElementById('samsAuthBody');
+    const isElevated = auth.role !== 'staff';
+    let html = '';
+
+    if (reasonText) {
+      html += `<div style="background:#fef2f2; border:1px solid #fecaca; border-left:3px solid #b91c1c; padding:10px 12px; font-size:0.81rem; color:#991b1b; margin-bottom:14px;">
+        <strong>Freigabe erforderlich:</strong> Für „${reasonText}“ wird <strong>${roleLabel(suggestedRole)}</strong> benötigt. Nach Eingabe der PIN wird die Aktion direkt geöffnet.
+      </div>`;
+    }
+
+    html += `
+      <div style="background:#f6f8fb; border:1px solid #e2e7ef; padding:12px 14px; margin-bottom:15px; font-size:0.81rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+          <div>
+            <div style="font-size:0.68rem; text-transform:uppercase; color:#5b6b80; font-weight:700; letter-spacing:0.5px;">Aktive Sitzung</div>
+            <strong style="color:#0c1b33; font-size:0.9rem;">${auth.user}</strong>
+          </div>
+          <span class="tag ${auth.role === 'admin' ? 'tag-gold' : (auth.role === 'supervisor' ? 'tag-blue' : 'tag-navy')}">${roleLabel(auth.role)}</span>
+        </div>
+        <div style="margin-top:7px; color:#334155; font-size:0.77rem;">
+          ${auth.role === 'admin'
+            ? 'Command-Vollzugriff aktiv: Personal einstellen/entfernen, Löschrechte, Backup-Import, PIN-Verwaltung &amp; Audit-Log.'
+            : (auth.role === 'supervisor'
+              ? 'Führungsstufe aktiv: Patientenstammdaten, Bettenkapazität, Dienstanweisungen &amp; Dienstausfälle. Löschfunktionen bleiben gesperrt.'
+              : 'Standard-Personal: Lesen, Neuaufnahmen, Vitalwerte &amp; PDF-Befunde. Lösch-, Dienstplan- &amp; Personaländerungen sind passwortgeschützt.')}
+        </div>
+        ${isElevated ? `<div style="margin-top:10px;"><button type="button" class="btn btn-sm btn-danger" onclick="SAMS.logout(); SAMS.closeAuthModal();">Abmelden &amp; Löschschutz aktivieren</button></div>` : ''}
+      </div>
+
+      <div class="form-grid" style="margin-bottom:12px;">
+        <div class="form-group">
+          <label>Berechtigungsstufe</label>
+          <select id="authRoleSelect" class="form-control">
+            <option value="supervisor" ${suggestedRole === 'supervisor' ? 'selected' : ''}>Stufe 2 · Schichtleitung / Ober- &amp; Chefarzt</option>
+            <option value="admin" ${suggestedRole !== 'supervisor' ? 'selected' : ''}>Stufe 3 · Command &amp; Executive Level</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Zugangs-PIN</label>
+          <input type="password" id="authPinInput" class="form-control" placeholder="PIN eingeben" onkeydown="if(event.key==='Enter') SAMS.submitAuthLogin()">
+        </div>
+        <div class="form-group full">
+          <label>Name / Dienstgrad für Revisionsprotokoll</label>
+          <input type="text" id="authUserName" class="form-control" value="${auth.role === 'staff' ? 'Dr. med. Liam Whitaker' : auth.user}">
+        </div>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <label style="font-size:0.79rem; color:#475569; display:flex; align-items:center; gap:6px; cursor:pointer;">
+          <input type="checkbox" id="authPersist" checked> Auf diesem Gerät angemeldet bleiben
+        </label>
+        <button type="button" class="btn btn-primary" onclick="SAMS.submitAuthLogin()">Freigabe aktivieren</button>
+      </div>`;
+
+    if (auth.role === 'admin') {
+      const logs = getAudit().slice(0, 15);
+      html += `
+        <hr style="border:none; border-top:1px solid #e2e7ef; margin:16px 0;">
+        <div style="font-weight:700; font-size:0.76rem; color:#0c1b33; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:8px;">Zugangscodes verwalten (Nur Command)</div>
+        <div class="form-grid" style="margin-bottom:10px;">
+          <div class="form-group"><label>Neuer PIN Stufe 2 (Leitung/OA)</label><input type="password" id="newSupPin" class="form-control" placeholder="Leer = unverändert"></div>
+          <div class="form-group"><label>Neuer PIN Stufe 3 (Command)</label><input type="password" id="newAdmPin" class="form-control" placeholder="Leer = unverändert"></div>
+        </div>
+        <button type="button" class="btn btn-sm btn-outline" onclick="SAMS.updatePins()" style="margin-bottom:16px;">Neue PINs speichern</button>
+
+        <div style="font-weight:700; font-size:0.76rem; color:#0c1b33; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:8px;">Revisionsprotokoll (Audit Log)</div>
+        <div style="max-height:190px; overflow-y:auto; border:1px solid #e2e7ef;">
+          <table class="data-table" style="font-size:0.75rem;">
+            <thead><tr><th>Zeit</th><th>Benutzer</th><th>Aktion</th><th>Details</th></tr></thead>
+            <tbody>${logs.map(l => `<tr><td class="mono" style="white-space:nowrap;">${l.ts}</td><td><strong>${l.user}</strong></td><td>${l.action}</td><td>${l.detail}</td></tr>`).join('')}</tbody>
+          </table>
+        </div>`;
+    }
+
+    body.innerHTML = html;
+    document.getElementById('samsAuthModal').classList.add('open');
+    setTimeout(() => { const el = document.getElementById('authPinInput'); if (el) el.focus(); }, 50);
+  }
+
+  function closeAuthModal() {
+    pendingAuthCallback = null;
+    const m = document.getElementById('samsAuthModal');
+    if (m) m.classList.remove('open');
+  }
+
+  function submitAuthLogin() {
+    const role = document.getElementById('authRoleSelect').value;
+    const pin = document.getElementById('authPinInput').value.trim();
+    const user = document.getElementById('authUserName').value.trim() || roleLabel(role);
+    const persist = document.getElementById('authPersist').checked;
+    const pins = getPins();
+
+    let valid = false;
+    if (role === 'admin' && pin === pins.admin) valid = true;
+    if (role === 'supervisor' && (pin === pins.supervisor || pin === pins.admin)) valid = true;
+
+    if (!valid) {
+      toast('Zugriff verweigert: Ungültiger Zugangscode.');
+      document.getElementById('authPinInput').value = '';
+      document.getElementById('authPinInput').focus();
+      return;
+    }
+
+    const cb = pendingAuthCallback;
+    pendingAuthCallback = null;
+    setAuth({ role, user, loginAt: new Date().toISOString() }, persist);
+    addAudit('Anmeldung', 'Freigabe ' + roleLabel(role) + ' erteilt');
+    const m = document.getElementById('samsAuthModal');
+    if (m) m.classList.remove('open');
+    toast('Freigabe erteilt: ' + user);
+    if (typeof cb === 'function') setTimeout(cb, 60);
+  }
+
+  function updatePins() {
+    if (!can('admin')) return;
+    const sup = document.getElementById('newSupPin').value.trim(), adm = document.getElementById('newAdmPin').value.trim();
+    if (!sup && !adm) return toast('Keine Änderung eingegeben.');
+    const pins = getPins();
+    if (sup) pins.supervisor = sup;
+    if (adm) pins.admin = adm;
+    savePins(pins);
+    addAudit('Sicherheit', 'System-Zugangscodes aktualisiert');
+    toast('Zugangscodes aktualisiert.');
+    closeAuthModal();
+  }
+
+  function updateAuthHeaderUI() {
+    const auth = getAuth();
+    const tag = document.getElementById('sidebarRoleTag');
+    const usr = document.getElementById('sidebarUserName');
+    const btn = document.getElementById('sidebarAuthBtn');
+    if (tag) {
+      tag.className = 'session-role-tag' + (auth.role === 'admin' ? ' role-admin' : (auth.role === 'supervisor' ? ' role-supervisor' : ''));
+      tag.textContent = auth.role === 'admin' ? 'STUFE 3 · COMMAND' : (auth.role === 'supervisor' ? 'STUFE 2 · LEITUNG' : 'STUFE 1 · BASIS');
+    }
+    if (usr) usr.textContent = auth.user;
+    if (btn) btn.textContent = auth.role === 'staff' ? 'Freigabe / Anmelden' : 'Berechtigung & Audit-Log';
+  }
+
+  function toggleSidebar() {
+    const sb = document.getElementById('appSidebar'), ov = document.getElementById('sidebarOverlay');
+    if (sb) sb.classList.toggle('open');
+    if (ov) ov.classList.toggle('open');
+  }
+
+  function getISOWeek(date) {
+    const d = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
+    d.setUTCDate(d.getUTCDate() + 4 - (d.getUTCDay() || 7));
+    return Math.ceil((((d - new Date(Date.UTC(d.getUTCFullYear(), 0, 1))) / 86400000) + 1) / 7);
+  }
+
+  function toast(msg) {
+    let el = document.getElementById('samsToast');
+    if (!el) { el = document.createElement('div'); el.id = 'samsToast'; el.className = 'sams-toast'; document.body.appendChild(el); }
+    el.textContent = msg; el.classList.add('show');
+    clearTimeout(el._timer);
+    el._timer = setTimeout(() => el.classList.remove('show'), 3400);
+  }
+
+  function initClock() {
+    const el = document.getElementById('samsClock');
+    if (!el) return;
+    const update = () => {
+      const now = new Date();
+      el.textContent = now.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }) +
+        ' · ' + now.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    };
+    update(); setInterval(update, 1000);
+  }
+
+  function getCurrentOnDuty(deptKey) {
+    const teams = load(KEYS.TEAMS, DEFAULT_TEAMS), strikes = load(KEYS.STRIKES, []), team = teams[deptKey] || [];
+    if (!team.length) return { name: 'Unbesetzt', role: 'Personal im Aufbau', replaced: false, noStaff: true };
+    const today = new Date(), monday = new Date(today);
+    monday.setDate(today.getDate() - (today.getDay() || 7) + 1);
+    const kw = getISOWeek(monday), normalIdx = kw % team.length, original = team[normalIdx];
+    const blocked = new Set();
+    strikes.forEach(s => { if (monday <= new Date(s.until + 'T23:59:59')) blocked.add(s.name); });
+    if (!blocked.has(original.name)) return { name: original.name, role: original.role, color: original.color, replaced: false, noStaff: false };
+    for (let j = 1; j < team.length; j++) {
+      const cand = team[(normalIdx + j) % team.length];
+      if (!blocked.has(cand.name)) return { name: cand.name, role: cand.role, color: cand.color, replaced: true, original: original.name, noStaff: false };
+    }
+    return { name: 'KEIN PERSONAL VERFÜGBAR', role: 'Ausfall gemeldet', replaced: false, noStaff: true };
+  }
+
+  function exportAllData() {
+    const dump = {
+      exportedAt: new Date().toISOString(),
+      system: 'San Andreas State Medical Services CIS',
+      patients: load(KEYS.PATIENTS, DEFAULT_PATIENTS),
+      reports: load(KEYS.REPORTS, []),
+      personnel: load(KEYS.PERSONNEL, DEFAULT_PERSONNEL),
+      teams: load(KEYS.TEAMS, DEFAULT_TEAMS),
+      strikes: load(KEYS.STRIKES, []),
+      notices: load(KEYS.NOTICES, DEFAULT_NOTICES),
+      beds: load(KEYS.BEDS, DEFAULT_BEDS),
+      academyReleases: load('sams_acad_releases_v1', {}),
+      academyResults: load('sams_acad_results_v1', []),
+      academyProgress: load('sams_acad_progress_v1', {})
+    };
+    const blob = new Blob([JSON.stringify(dump, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'SAMS_CIS_Backup_' + new Date().toISOString().slice(0,10) + '.json';
+    a.click(); URL.revokeObjectURL(url);
+    addAudit('Backup-Export', 'Vollständiges System-Backup exportiert');
+    toast('System-Backup als JSON heruntergeladen.');
+  }
+
+  function importAllData(file, onDone) {
+    if (!requireRole('admin', 'System-Backup einspielen & Daten überschreiben')) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const data = JSON.parse(reader.result);
+        if (data.patients) save(KEYS.PATIENTS, data.patients);
+        if (data.reports) save(KEYS.REPORTS, data.reports);
+        if (data.personnel) save(KEYS.PERSONNEL, data.personnel);
+        if (data.teams) save(KEYS.TEAMS, data.teams);
+        if (data.strikes) save(KEYS.STRIKES, data.strikes);
+        if (data.notices) save(KEYS.NOTICES, data.notices);
+        if (data.beds) save(KEYS.BEDS, data.beds);
+        if (data.academyReleases) save('sams_acad_releases_v1', data.academyReleases);
+        if (data.academyResults) save('sams_acad_results_v1', data.academyResults);
+        if (data.academyProgress) save('sams_acad_progress_v1', data.academyProgress);
+        addAudit('Backup-Import', 'JSON-Backup eingespielt');
+        toast('Backup erfolgreich eingespielt.');
+        if (onDone) onDone();
+      } catch (err) { alert('Ungültige JSON-Backup-Datei.'); }
+    };
+    reader.readAsText(file);
+  }
+
+  document.addEventListener('DOMContentLoaded', () => { initClock(); updateAuthHeaderUI(); });
+
+  return {
+    KEYS, RANK_CATALOG,
+    getPatients: () => load(KEYS.PATIENTS, DEFAULT_PATIENTS),
+    savePatients: (v) => save(KEYS.PATIENTS, v),
+    getReports: () => load(KEYS.REPORTS, []),
+    saveReports: (v) => save(KEYS.REPORTS, v),
+    getPersonnel: () => load(KEYS.PERSONNEL, DEFAULT_PERSONNEL),
+    savePersonnel: (v) => save(KEYS.PERSONNEL, v),
+    getTeams: () => load(KEYS.TEAMS, DEFAULT_TEAMS),
+    saveTeams: (v) => save(KEYS.TEAMS, v),
+    getStrikes: () => load(KEYS.STRIKES, []),
+    saveStrikes: (v) => save(KEYS.STRIKES, v),
+    getNotices: () => load(KEYS.NOTICES, DEFAULT_NOTICES),
+    saveNotices: (v) => save(KEYS.NOTICES, v),
+    getBeds: () => load(KEYS.BEDS, DEFAULT_BEDS),
+    saveBeds: (v) => save(KEYS.BEDS, v),
+    getAudit, addAudit,
+    getAuth, can, requireRole, roleLabel,
+    openAuthModal, closeAuthModal, submitAuthLogin, logout, updatePins,
+    toggleSidebar, getISOWeek, getCurrentOnDuty, toast, exportAllData, importAllData
+  };
+})();
+
+</script>
+<script>
+  let currentType = 'command';
+
+  function initRankDropdown() {
+    const groups = [
+      { lvl: 1, label: '1. Command & Executive Level' },
+      { lvl: 2, label: '2. Hospital Medical Staff' },
+      { lvl: 3, label: '3. EMS & Field Operations' }
+    ];
+    document.getElementById('newMemberRank').innerHTML = groups.map(g =>
+      `<optgroup label="${g.label}">` +
+      SAMS.RANK_CATALOG.filter(r => r.level === g.lvl).map(r => `<option value="${r.rank}">${r.code} · ${r.rank}</option>`).join('') +
+      '</optgroup>'
+    ).join('');
+  }
+
+  function renderTeamChips() {
+    const canAdm = SAMS.can('admin');
+    const list = SAMS.getTeams()[currentType] || [];
+    document.getElementById('teamMembersList').innerHTML = list.length ? list.map((m, idx) => `
+      <span class="tag tag-navy" style="border-left:3px solid ${m.color}; padding:4px 8px;">
+        ${m.name} · ${m.role}
+        ${canAdm ? `<button type="button" onclick="removeTeamMember(${idx})" style="border:none; background:none; color:#b91c1c; font-weight:700; cursor:pointer; margin-left:4px;">×</button>` : ''}
+      </span>`).join('') : '<span style="font-size:0.79rem; color:var(--ink-500);">Noch kein Personal in dieser Rotation zugewiesen.</span>';
+  }
+
+  function addTeamMember() {
+    SAMS.requireRole('admin', 'Personal zur Dienstplan-Rotation hinzufügen', () => {
+      const name = document.getElementById('newMemberName').value.trim();
+      const rank = document.getElementById('newMemberRank').value;
+      if (!name) return alert('Bitte einen Namen eingeben.');
+      const rMeta = SAMS.RANK_CATALOG.find(r => r.rank === rank) || { color: '#1458b5' };
+      const teams = SAMS.getTeams();
+      teams[currentType] = teams[currentType] || [];
+      teams[currentType].push({ name, role: rank, color: rMeta.color });
+      SAMS.saveTeams(teams);
+      SAMS.addAudit('Dienstplan', `${name} (${rank}) zu "${currentType}" hinzugefügt`);
+      document.getElementById('newMemberName').value = '';
+      renderPlan();
+      SAMS.toast(`${name} zur Rotation hinzugefügt.`);
+    });
+  }
+
+  function removeTeamMember(idx) {
+    SAMS.requireRole('admin', 'Personal aus Dienstplan entfernen', () => {
+      const teams = SAMS.getTeams();
+      const removed = teams[currentType][idx].name;
+      teams[currentType].splice(idx, 1);
+      SAMS.saveTeams(teams);
+      SAMS.addAudit('Dienstplan', `${removed} aus "${currentType}" entfernt`);
+      renderPlan();
+      SAMS.toast(`${removed} entfernt.`);
+    });
+  }
+
+  function strikePerson(personName) {
+    SAMS.requireRole('supervisor', 'Dienstausfall eintragen', () => {
+      const defDate = new Date(Date.now() + 7*86400000).toISOString().slice(0,10);
+      const until = prompt(`Globaler Dienstausfall für ${personName}:\nAbwesend bis einschließlich Datum (JJJJ-MM-TT):`, defDate);
+      if (!until) return;
+      const strikes = SAMS.getStrikes(); strikes.push({ name: personName, until });
+      SAMS.saveStrikes(strikes); SAMS.addAudit('Dienstausfall', `${personName} bis ${until}`);
+      renderPlan(); SAMS.toast(`Ausfall für ${personName} eingetragen.`);
+    });
+  }
+
+  function resetPersonStrike(personName) {
+    SAMS.requireRole('supervisor', 'Dienstausfall aufheben', () => {
+      SAMS.saveStrikes(SAMS.getStrikes().filter(s => s.name !== personName));
+      SAMS.addAudit('Dienstplan', `Ausfall für ${personName} aufgehoben`);
+      renderPlan(); SAMS.toast('Ausfall aufgehoben.');
+    });
+  }
+
+  function clearAllStrikes() {
+    SAMS.requireRole('admin', 'Alle globalen Ausfälle zurücksetzen', () => {
+      if (!confirm('Alle globalen Ausfälle zurücksetzen?')) return;
+      SAMS.saveStrikes([]); SAMS.addAudit('Dienstplan', 'Alle Ausfälle zurückgesetzt'); renderPlan(); SAMS.toast('Ausfälle zurückgesetzt.');
+    });
+  }
+
+  function changeDept(type, btn) {
+    currentType = type;
+    document.querySelectorAll('.dept-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderPlan();
+  }
+
+  function renderPlan() {
+    const canSup = SAMS.can('supervisor'), canAdm = SAMS.can('admin');
+    document.getElementById('adminPanel').classList.toggle('open', canAdm);
+
+    const authBar = document.getElementById('dpAccessBar');
+    authBar.className = 'clearance-strip' + (canSup ? ' elevated' : '');
+    if (canAdm) {
+      authBar.innerHTML = '<span><strong>Command-Zugriff aktiv:</strong> Personalbesetzung sowie Ausfall- und Vertretungssteuerung freigeschaltet.</span>';
+    } else if (canSup) {
+      authBar.innerHTML = '<span><strong>Leitungsstufe aktiv:</strong> Ausfälle und Vertretungen können eingetragen werden. Personaländerungen erfordern Command-Freigabe.</span>';
+    } else {
+      authBar.innerHTML = `<span><strong>Leseansicht aktiv:</strong> Änderungen am Dienstplan sind geschützt.</span><button type="button" class="btn btn-sm btn-primary" onclick="SAMS.openAuthModal('supervisor', 'Dienstplan verwalten')">Freigabe aktivieren</button>`;
+    }
+
+    renderTeamChips();
+
+    const container = document.getElementById('scheduleContainer');
+    const team = SAMS.getTeams()[currentType] || [];
+    const globalStrikes = SAMS.getStrikes();
+
+    if (!team.length) {
+      container.innerHTML = `<div style="padding:36px 24px; text-align:center;">
+        <strong style="color:var(--navy-900); font-size:0.94rem;">Aktuell unbesetzt · Personal im Aufbau</strong>
+        <p style="color:var(--ink-500); font-size:0.81rem; margin:6px auto 0; max-width:540px;">Für diesen Bereich wurde noch kein eigenes Einsatzpersonal zugewiesen. Über Command-Freigabe (PIN) können Mitarbeiter direkt im Bereich „Personal &amp; Ränge“ oder oben im Admin-Panel eingetragen werden.</p>
+      </div>`;
+      return;
+    }
+
+    const today = new Date();
+    let rowsHtml = '';
+    for (let i = -1; i < 11; i++) {
+      const d = new Date(today);
+      d.setDate(today.getDate() - (today.getDay() || 7) + 1 + (i * 7));
+      const kw = SAMS.getISOWeek(d);
+      const endWeek = new Date(d.getTime() + 6 * 86400000);
+      const range = d.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }) + ' – ' + endWeek.toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit' });
+      const monthName = d.toLocaleDateString('de-DE', { month: 'short', year: 'numeric' });
+
+      const normalIdx = kw % team.length, originalMember = team[normalIdx];
+      const unavailable = new Set();
+      globalStrikes.forEach(s => { if (d <= new Date(s.until + 'T23:59:59')) unavailable.add(s.name); });
+
+      let assigned = originalMember, isErsatz = false, noStaff = false;
+      if (!team.some(m => !unavailable.has(m.name))) noStaff = true;
+      else if (unavailable.has(originalMember.name)) {
+        isErsatz = true;
+        for (let j = 1; j < team.length; j++) {
+          const cand = team[(normalIdx + j) % team.length];
+          if (!unavailable.has(cand.name)) { assigned = cand; break; }
+        }
+      }
+
+      const isThisWeek = (i === 0);
+      const safeOrig = originalMember.name.replace(/'/g, "\\'");
+
+      rowsHtml += `
+        <tr class="${isThisWeek ? 'row-current-week' : ''}">
+          <td class="mono" style="font-weight:700; color:var(--navy-900); white-space:nowrap;">
+            KW ${String(kw).padStart(2, '0')} ${isThisWeek ? '<span class="tag tag-gold" style="margin-left:4px;">Aktuell</span>' : ''}
+          </td>
+          <td class="mono" style="font-size:0.78rem; color:var(--ink-700); white-space:nowrap;">${range}</td>
+          <td style="font-size:0.76rem; color:var(--ink-500);">${monthName}</td>
+          <td>
+            ${noStaff
+              ? '<strong style="color:var(--red-600);">KEIN PERSONAL VERFÜGBAR</strong>'
+              : `<div style="font-weight:700; color:${assigned.color};">${assigned.name}</div>
+                 <div style="font-size:0.74rem; color:var(--ink-500);">${assigned.role}</div>
+                 ${isErsatz ? `<div style="font-size:0.72rem; color:var(--red-600); font-weight:600;">Vertretung für <span class="strikethrough-name">${originalMember.name}</span></div>` : ''}`}
+          </td>
+          <td><span class="tag ${noStaff ? 'tag-red' : (isErsatz ? 'tag-amber' : 'tag-green')}">${noStaff ? 'Vakant' : (isErsatz ? 'Vertretung' : 'Regeldienst')}</span></td>
+          <td style="text-align:right; white-space:nowrap;">
+            ${canSup ? `
+              <button type="button" class="btn btn-outline btn-sm" onclick="strikePerson('${safeOrig}')">Ausfall</button>
+              ${(isErsatz || noStaff) ? `<button type="button" class="btn btn-gold btn-sm" onclick="resetPersonStrike('${safeOrig}')">Reset</button>` : ''}
+            ` : '<span style="font-size:0.73rem; color:var(--ink-400);">–</span>'}
+          </td>
+        </tr>`;
+    }
+
+    container.innerHTML = `
+      <table class="data-table">
+        <thead><tr><th>KW</th><th>Zeitraum</th><th>Monat</th><th>Eingeteiltes Personal</th><th>Status</th><th style="text-align:right;">Steuerung</th></tr></thead>
+        <tbody>${rowsHtml}</tbody>
+      </table>`;
+  }
+
+  document.addEventListener('DOMContentLoaded', () => { initRankDropdown(); renderPlan(); });
+  window.addEventListener('sams-auth-changed', renderPlan);
+</script>
+</body>
+</html>
