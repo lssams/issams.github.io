@@ -854,9 +854,7 @@ body.auth-locked .app-shell {
       <div class="nav-section-label">Klinisches Handbuch</div>
       <a href="medis.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg><span>Arzneimittel &amp; Rechner</span></a>
       <a href="wdb.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4"/><path d="m9 14 2 2 4-4"/></svg><span>Leitlinien &amp; SOPs</span></a>
-      <a href="handouts.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Einsatz-Handouts (PDF)</span></a>
     </nav>
-    
 
     <div class="sidebar-session">
       <div class="session-meta">
@@ -909,6 +907,7 @@ body.auth-locked .app-shell {
               <div class="form-group full"><label>Dokumentvorlage</label><select id="fDocType" class="form-control" onchange="applyTemplate()"><option value="arztbrief">Ärztlicher Entlassungsbericht / Arztbrief</option><option value="zna">Notaufnahme-Befundbericht (ZNA / ER)</option><option value="epcr">Präklinisches Einsatzprotokoll (SAMS ePCR)</option><option value="attest">Ärztliches Attest / Dienstfähigkeitsgutachten</option></select></div>
               <div class="form-group full"><label>Ausstellende Einrichtung</label><select id="fFacility" class="form-control" onchange="updatePreview()"><option value="pillbox">Pillbox Hill Medical Center (Los Santos)</option><option value="sandy">Sandy Shores Medical Center (Blaine County)</option><option value="paleto">Paleto Bay Medical Clinic (Blaine County)</option><option value="ems">SAMS Ambulance Division – EMS Command</option></select></div>
               <div class="form-group full"><label>Aus Patientenakte (ePA) übernehmen</label><select id="fPatientSelect" class="form-control" onchange="loadSelectedPatient()"><option value="">-- Manuelle Eingabe oder Patient auswählen --</option></select></div>
+              <div class="form-group full"><label>Aus FiveEmergency Patientenbericht (PCR) übernehmen</label><select id="fFePcrSelect" class="form-control" onchange="loadSelectedFePcr()"><option value="">-- Synchronisierten FiveEmergency PCR wählen --</option></select></div>
             </div>
           </div>
 
@@ -2121,6 +2120,17 @@ const RANK_CATALOG = [
     document.getElementById('fPatientSelect').innerHTML = '<option value="">-- Manuelle Eingabe oder Patient aus ePA wählen --</option>' +
       SAMS.getPatients().map(p => `<option value="${p.id}">${p.lastName}, ${p.firstName} (${p.id} · ${p.status})</option>`).join('');
     document.getElementById('fStaffSelect').innerHTML = SAMS.getPersonnel().map(s => `<option value="${s.id}">${s.name} · ${s.rank}${s.secondaryRank ? ' & ' + s.secondaryRank : ''}</option>`).join('');
+    const feSel = document.getElementById('fFePcrSelect');
+    if (feSel) {
+      const feDocs = SAMS.getReports().filter(r => r.source === 'FiveEmergency' || String(r.id || '').startsWith('FE_PCR_'));
+      feSel.innerHTML = '<option value="">-- Synchronisierten FiveEmergency PCR wählen (' + feDocs.length + ' verfügbar) --</option>' +
+        feDocs.map(r => `<option value="${r.id}">${r.docTitle || r.caseNumber} · ${r.patName} (${fmtDateDE(r.reportDate)})</option>`).join('');
+    }
+  }
+  function loadSelectedFePcr() {
+    const id = document.getElementById('fFePcrSelect').value;
+    if (!id) return;
+    loadArchivedReport(id);
   }
   function loadSelectedStaff() {
     const s = SAMS.getPersonnel().find(x => x.id === document.getElementById('fStaffSelect').value); if (!s) return;
